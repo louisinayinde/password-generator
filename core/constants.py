@@ -1,0 +1,5 @@
+MIN_LENGTH = 8
+DEFAULT_LENGTH = 12
+MIN_UPPERCASE = 1
+MIN_DIGITS = 1
+SPECIAL_CHARACTERS = "!@#$%^&*()-_=+[]{}|;:,.<>?/~`"
